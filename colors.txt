@@ -1,15 +1,90 @@
-#BFA129
-#3D2506
-#FFFFFFF
-#5170FF
-#0C0C0C
-#73737373
-#3A0202
-#076C32
-#991818
-#969E0A
-#E98C10
-#B90606
-#27001E
-#C46161
-#96BCD4
+━━━━━━━━━━━━━━━━━━
+BRAND COLORS
+━━━━━━━━━━━━━━━━━━
+Gold: #C6A64A
+Blue: #6481F5
+Soft Blue: #ABBCFF
+Red: #A9232D
+Green: #187A49
+Brown: #49331B
+━━━━━━━━━━━━━━━━━━
+2. DARK THEME
+━━━━━━━━━━━━━━━━━━
+Background: #101114
+Secondary Background: #181A20
+Surface / Cards: #20232B
+Elevated Surface: #292D37
+Primary Text: #F5F5F7
+Paragraph Text: #C1C3CC
+Secondary Text: #9296A3
+Muted Text: #6E7280
+Important Text: #D6B65A
+━━━━━━━━━━━━━━━━━━
+3. LIGHT THEME
+━━━━━━━━━━━━━━━━━━
+Background: #F7F7F9
+Secondary Background: #EFEFF3
+Surface / Cards: #FFFFFF
+Elevated Surface: #FFFFFF
+Primary Text: #171820
+Paragraph Text: #424550
+Secondary Text: #6F7280
+Muted Text: #9295A0
+Important Text: #8C6B13
+━━━━━━━━━━━━━━━━━━
+4. OBJECTS & INTERACTIONS
+━━━━━━━━━━━━━━━━━━
+Primary Button: #C6A64A
+Secondary Button: #6481F5
+Selected / Focus: #ABBCFF
+Danger Action: #A9232D
+Dark Border: #343844
+Light Border: #E2E3E9
+Dark Input: #181A20
+Light Input: #FFFFFF
+Divider Dark: #30333C
+Divider Light: #E5E5EA
+━━━━━━━━━━━━━━━━━━
+5. SEMANTIC COLORS
+━━━━━━━━━━━━━━━━━━
+Success: #75D6A0
+Success Background: #173D2B
+Error: #F28F98
+Error Background: #48262B
+Warning: #EBC16C
+Warning Background: #45371F
+Information: #8ABCEB
+Information Background: #20354B
+━━━━━━━━━━━━━━━━━━
+6. GLASSMORPHISM
+━━━━━━━━━━━━━━━━━━
+Glass Background: #FFFFFF14
+Glass Subtle: #FFFFFF0D
+Glass Elevated: #FFFFFF20
+Glass Border: #FFFFFF30
+Glass Highlight: #FFFFFF66
+Glass Blur: 20px
+━━━━━━━━━━━━━━━━━━
+7. TYPOGRAPHY
+━━━━━━━━━━━━━━━━━━
+Primary Font: Inter
+Alternative Font: SF Pro
+Alternative Font: Plus Jakarta Sans
+Arabic Font: Noto Sans Arabic
+Font Style: Sans-Serif
+━━━━━━━━━━━━━━━━━━
+8. ROUNDED GEOMETRY
+━━━━━━━━━━━━━━━━━━
+XS: 8px
+SM: 12px
+MD: 16px
+LG: 22px
+XL: 28px
+2XL: 36px
+FULL: 9999px
+━━━━━━━━━━━━━━━━━━
+9. VISUAL EFFECTS
+━━━━━━━━━━━━━━━━━━
+Card Shadow: 0 8px 32px #00000020
+Dialog Shadow: 0 16px 48px #00000035
+━━━━━━━━━━━━━━━━━━
